@@ -7,7 +7,6 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |Nombre  |Correo   | Github user
 |---|---|---|
 |Oscar Uriel Tobar Rios   | o.tobar@uniandes.edu.co  | oscartobarrios |
-|Dario Fernando Herrera González	 | c.riverao@uniandes.edu.co | criverao |
 |Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  | wilson1234567891962 |	
 
 ----
