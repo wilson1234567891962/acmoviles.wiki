@@ -8,7 +8,8 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |---|---|---|
 |Oscar Uriel Tobar Rios   | o.tobar@uniandes.edu.co  | oscartobarrios |
 |Hawer Forero   | h.foreror@uniandes.edu.co   | hawerforerouniandes |
-|Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  | wilson1234567891962 |	
+|Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  | wilson1234567891962 |
+|Jael Alexander Rivera Oviedo | ja.riverao1@uniandes.edu.co  | ja-rivera94 |	
 
 ----
 
