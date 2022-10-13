@@ -4,7 +4,7 @@ La estimación de los puntos de historias de usuario se llevó a cabo a través 
 
 | Identificador          | Nombre       | Puntaje (PHU)|
 |------------------------|--------------|-----------------|
-| [HU001](HU001) | Consultar catálogo de álbumes | |
+| [HU001](HU001) | Consultar catálogo de álbumes | 8 |
 | [HU002](HU002) | Consultar la información detallada de un álbum   | |
 | [HU003](HU003) | Consultar el listado de artistas   | 5 |
 | [HU004](HU004) | Consultar la información detallada de un artista   ||
