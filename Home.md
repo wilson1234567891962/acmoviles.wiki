@@ -24,6 +24,7 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |Revisar la documentación que toca entregar al final de cada semana| Todos |Coursera|
 |Establecer un orden en la reunión de acuerdo a la agenda de las tareas a llevar a cabo | Team |Google Meets |
 |Estar pendientes de las actividades transversales del proyecto que requieran intervención de todo el equipo | Todos  |Google Meets |
+|Hacer revisión de la entrega de la semana, Viernes 8:00 PM    | Todos  |Google Meets |
 
 ------
 
