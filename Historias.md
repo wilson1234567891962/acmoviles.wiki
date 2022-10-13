@@ -6,7 +6,7 @@ La estimación de los puntos de historias de usuario se llevó a cabo a través 
 |------------------------|--------------|-----------------|
 | [HU001](HU001) | Consultar catálogo de álbumes | |
 | [HU002](HU002) | Consultar la información detallada de un álbum   | |
-| [HU003](HU003) | Consultar el listado de artistas   | |
+| [HU003](HU003) | Consultar el listado de artistas   | 5 |
 | [HU004](HU004) | Consultar la información detallada de un artista   ||
 | [HU005](HU005) | Consultar el listado de coleccionistas   ||
 | [HU006](HU006) | Consultar la información detallada de un coleccionista   ||
