@@ -11,4 +11,4 @@ La estimación de los puntos de historias de usuario se llevó a cabo a través 
 | [HU005](HU005) | Consultar el listado de coleccionistas   | 5 |
 | [HU006](HU006) | Consultar la información detallada de un coleccionista   | 8 |
 | [HU007](HU007) | Crear un álbum  |13|
-| [HU008](HU008) | Asociar tracks con un álbum ||
+| [HU008](HU008) | Asociar tracks con un álbum | 13|
