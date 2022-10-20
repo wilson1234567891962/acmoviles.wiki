@@ -3,6 +3,7 @@
 * [Mockup Navegable](Mockup)
 * [Puntuacion de historia](Historias)
 * [Evidencia de la reunion del video semana 1  ](Evidencia)
+* [Evidencia de la reunion del video semana 2  ](Evidencia2)
 #### Sprint 1
 
 #### Sprint 2
