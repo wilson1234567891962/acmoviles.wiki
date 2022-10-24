@@ -2,7 +2,7 @@
 
 Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
-|Acuerdo|Quienes|Medio|
+|Nombre|Email|Usuario|
 |---|---|---|
 |Oscar Uriel Tobar Rios   | o.tobar@uniandes.edu.co  | oscartobarrios |
 |Hawer Forero   | h.foreror@uniandes.edu.co   | hawerforerouniandes |
