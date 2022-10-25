@@ -3,14 +3,6 @@
 
 A continuación se propone un flujo de trabajo base para el desarrollo del proyecto del curso.
 
-### Repositorios
----
-
-|Nombre   |Ubicación (url/directorio)   |Propósito   |
-|---|---|---|
-|MISW4201-202214-Backend-Grupo38   |[https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo38](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo38)  | Repositorio Backend de la aplicación E-porra   |
-|MISW4201-202214-FrontEnd-Grupo38   |[https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo38](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-FrontEnd-Grupo38)  | Repositorio FrontEnd de la aplicación E-porra   |
-  
 ### Ramas
 ---
   
