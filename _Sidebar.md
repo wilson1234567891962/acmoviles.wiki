@@ -9,6 +9,7 @@
 #### Sprint 1
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint1)
 * [Estrategia de versionamiento](GIT-FLOW)
+* [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 #### Sprint 2
 
 #### Sprint 3
