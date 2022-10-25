@@ -4,6 +4,7 @@
 * [Puntuacion de historia](Historias)
 * [Evidencia de la reunion del video semana 1  ](Evidencia)
 * [Evidencia de la reunion del video semana 2  ](Evidencia2)
+* [Evidencia de la reunion del video semana 3  ](Evidencia3)
 * [Retroespectiva ](Retroespectiva-inception)
 #### Sprint 1
 
