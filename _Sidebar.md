@@ -7,7 +7,7 @@
 * [Evidencia de la reunion del video semana 3  ](Evidencia3)
 * [Retroespectiva ](Retroespectiva-inception)
 #### Sprint 1
-* [Git Flow ](GIT-FLOW)
+* [Estrategia de versionamiento](GIT-FLOW)
 #### Sprint 2
 
 #### Sprint 3
