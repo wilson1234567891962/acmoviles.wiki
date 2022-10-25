@@ -8,7 +8,7 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
   
 |Nombre rama   |Propósito   |
 |---|---|
-|Master / Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
+|Main   | Esta rama principal del proyecto   |
 |Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
