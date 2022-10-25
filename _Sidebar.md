@@ -10,6 +10,7 @@
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint1)
 * [Estrategia de versionamiento](GIT-FLOW)
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/w_gonzalezg_uniandes_edu_co/EbaSskjpXl1Jqc3qqs7MTsoBOxHpVLucEY0sQOmWQ-qL6A?e=rb7gg1)
 #### Sprint 2
 
 #### Sprint 3
