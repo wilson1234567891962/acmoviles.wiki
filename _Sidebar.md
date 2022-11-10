@@ -22,5 +22,5 @@
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 
 #### Sprint 3
-* [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
+
 	
