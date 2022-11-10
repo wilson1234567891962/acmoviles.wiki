@@ -15,6 +15,6 @@
 
 
 #### Sprint 2
-
+* [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 #### Sprint 3
 	
