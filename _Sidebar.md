@@ -15,6 +15,7 @@
 
 
 #### Sprint 2
+* [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 #### Sprint 3
 	
