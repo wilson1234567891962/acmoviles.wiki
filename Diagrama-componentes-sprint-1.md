@@ -1,3 +1,3 @@
 ## Diagrama de arquitectura 
 
-![Arq-mov-sprint1](https://user-images.githubusercontent.com/78746286/140629085-6d437802-404c-43ea-9d72-5bacdb8eb099.jpeg)
+![compnete vpd](https://user-images.githubusercontent.com/78829003/142784691-03fd2783-f290-4b06-a3e3-8c8e540d95ab.jpg)
