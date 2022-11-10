@@ -19,6 +19,8 @@
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
+* [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
+
 #### Sprint 3
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 	
