@@ -15,7 +15,7 @@
 
 
 #### Sprint 2
-* [Burdom Chart Sprint 1] (https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
+* [Burdom Chart Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
