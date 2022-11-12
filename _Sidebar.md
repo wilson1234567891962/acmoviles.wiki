@@ -13,6 +13,7 @@
 * [Evidencia reunion del video semana 3  ](Evidencia3)
 * [Evidencia reunion del video semana 4  ](Evidencia4)
 * [Burdom Chart Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
+* [Retroespectiva ](Retroespectiva-sprint1)
 
 #### Sprint 2
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
