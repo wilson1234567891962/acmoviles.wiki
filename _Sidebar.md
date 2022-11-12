@@ -10,8 +10,8 @@
 * [Estrategia de versionamiento](GIT-FLOW)
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/w_gonzalezg_uniandes_edu_co/EbaSskjpXl1Jqc3qqs7MTsoBOxHpVLucEY0sQOmWQ-qL6A?e=rb7gg1)
-* [Evidencia de la reunion del video semana 3  ](Evidencia3)
-* [Evidencia de la reunion del video semana 4  ](Evidencia4)
+* [Evidencia reunion del video semana 3  ](Evidencia3)
+* [Evidencia reunion del video semana 4  ](Evidencia4)
 * [Burdom Chart Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
 
 #### Sprint 2
@@ -19,7 +19,7 @@
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
-* [Evidencia de la reunion del video semana 5  ](Evidencia5)
+* [Evidencia reunion del video semana 5  ](Evidencia5)
 
 #### Sprint 3
 
