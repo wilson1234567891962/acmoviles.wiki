@@ -5,7 +5,7 @@ Compromisos adquiridos
 
 Detalle | Acuerdo 
 -- | -- 
-Acuerdo de horario de reuniones | Se va hacer los lunes a las 8 PM y viernes opcional a las 8 PM
-Definir el grupo de comunicación que se va usar en slack| Se va usar el grupo ingeniera-de-s-g-6rx de slack
+Aprovechar las sesiones de preguntas de los lunes | Se asigna un responsable por semana para participar en la sesión de preguntas
+Asignar un revisor en el envió de los pull requests | En github se define el responsable de revisión
 
  
