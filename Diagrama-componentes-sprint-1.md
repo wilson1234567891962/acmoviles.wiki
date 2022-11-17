@@ -1,3 +1,7 @@
 ## Diagrama de arquitectura 
 
 ![compnete vpd](https://user-images.githubusercontent.com/78829003/142784691-03fd2783-f290-4b06-a3e3-8c8e540d95ab.jpg)
+
+Diagrama de clases de fragment
+
+![Package fragments](https://user-images.githubusercontent.com/33532595/202329369-abefe751-32de-45b4-9278-730711a3fa64.png)
