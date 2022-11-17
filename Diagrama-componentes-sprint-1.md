@@ -14,3 +14,9 @@
 
 
 ![Package repositories](https://user-images.githubusercontent.com/33532595/202329687-225286c7-6a21-4868-93aa-e341d63a9617.png)
+
+## Diagrama de network
+
+![Package network](https://user-images.githubusercontent.com/33532595/202329786-8ac0506c-4f94-447e-b050-63eb22cdb94c.png)
+
+
