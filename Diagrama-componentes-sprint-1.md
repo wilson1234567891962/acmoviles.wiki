@@ -23,4 +23,8 @@
 
 ![Package dto](https://user-images.githubusercontent.com/33532595/202329920-206f1a76-cb07-4ac2-89d2-f9f3311f95ac.png)
 
+## Diagrama de  DATABASE
+
+![Package dto](https://user-images.githubusercontent.com/33532595/202330033-1940ed54-7403-4191-a7f2-59de2aa4b63a.png)
+
 
