@@ -19,4 +19,8 @@
 
 ![Package network](https://user-images.githubusercontent.com/33532595/202329786-8ac0506c-4f94-447e-b050-63eb22cdb94c.png)
 
+## Diagrama de  DTO
+
+![Package dto](https://user-images.githubusercontent.com/33532595/202329920-206f1a76-cb07-4ac2-89d2-f9f3311f95ac.png)
+
 
