@@ -9,3 +9,8 @@
 ## Diagrama de VioModel
 
 ![Package viewmodel](https://user-images.githubusercontent.com/33532595/202329560-5fcebee5-3860-4447-bb19-8f81f985fc70.png)
+
+## Diagrama de repository
+
+
+![Package repositories](https://user-images.githubusercontent.com/33532595/202329687-225286c7-6a21-4868-93aa-e341d63a9617.png)
