@@ -22,6 +22,7 @@
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 * [Evidencia reunion del video semana 5  ](Evidencia5)
 * [Micro-optimizaciones](Optimizaciones)
+* [Perfilamiento de la app](perfilamiento-app)
 #### Sprint 3
 
 	
