@@ -21,6 +21,7 @@
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 * [Evidencia reunion del video semana 5  ](Evidencia5)
+* [Evidencia reunion del video semana 6  ](Evidencia6)
 * [Micro-optimizaciones](Optimizaciones)
 * [Perfilamiento de la app](perfilamiento-app)
 #### Sprint 3
