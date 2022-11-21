@@ -18,7 +18,7 @@
 #### Sprint 2
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
 * [Diagrama de arquitectura Sprint 2](Diagrama-componentes-sprint-1)
-* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/w_gonzalezg_uniandes_edu_co/EYkJVQWNlg5ItzX96cm6YP0BY4TirzeG33in4VXOx4FAqw?e=QXGQvF)
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 * [Evidencia reunion del video semana 5  ](Evidencia5)
 * [Evidencia reunion del video semana 6  ](Evidencia6)
