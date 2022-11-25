@@ -27,4 +27,5 @@
 #### Sprint 3
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint3)
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
+* [Evidencia reunion del video semana 7  ](Evidencia7)
 	
