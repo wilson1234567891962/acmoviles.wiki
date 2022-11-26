@@ -15,6 +15,7 @@
 * [Burdom Chart Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
 * [Retroespectiva ](Retroespectiva-sprint1)
 * [Reflexión estimación iteración 1](https://uniandes-my.sharepoint.com/:x:/g/personal/o_tobar_uniandes_edu_co/EZfcdV9rdXlEpzTKPBL4JDgB4P5UNO4KFIcKITgYg3deaA?e=vNEaPa)
+
 #### Sprint 2
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint2)
 * [Diagrama de arquitectura Sprint 2](Diagrama-componentes-sprint-1)
@@ -26,9 +27,11 @@
 * [Perfilamiento de la app](perfilamiento-app)
 * [Retroespectiva Sprint 1](https://miro.com/app/board/uXjVPAdc_a4=/)
 * [Reflexión estimación Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
+
 #### Sprint 3
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint3)
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
 * [Evidencia reunion del video semana 7  ](Evidencia7)
+* [Inventario de pruebas de las historias Sprint 3](Inventario-pruebas-sprint-3)
 
 	
