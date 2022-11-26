@@ -33,5 +33,5 @@
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
 * [Evidencia reunion del video semana 7  ](Evidencia7)
 * [Inventario de pruebas de las historias Sprint 3](Inventario-pruebas-sprint-3)
-
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/w_gonzalezg_uniandes_edu_co/EYkJVQWNlg5ItzX96cm6YP0BY4TirzeG33in4VXOx4FAqw?e=QXGQvF)
 	
