@@ -25,7 +25,7 @@
 * [Evidencia reunion del video semana 6  ](Evidencia6)
 * [Micro-optimizaciones](Optimizaciones)
 * [Perfilamiento de la app](perfilamiento-app)
-* [Retroespectiva Sprint 1](https://miro.com/app/board/uXjVPAdc_a4=/)
+* [Retroespectiva Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
 * [Reflexión estimación Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
 
 #### Sprint 3
