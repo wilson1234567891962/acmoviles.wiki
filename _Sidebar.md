@@ -24,8 +24,11 @@
 * [Evidencia reunion del video semana 6  ](Evidencia6)
 * [Micro-optimizaciones](Optimizaciones)
 * [Perfilamiento de la app](perfilamiento-app)
+* [Retroespectiva Sprint 1](https://miro.com/app/board/uXjVPAdc_a4=/)
+* [Reflexión estimación Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
 #### Sprint 3
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint3)
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
 * [Evidencia reunion del video semana 7  ](Evidencia7)
+
 	
