@@ -1,0 +1,85 @@
+# ANTES DE LAS CORRECCIONES
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinyls. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+![screen1](https://user-images.githubusercontent.com/98785756/204155348-238066de-552d-4bdd-a04a-86b2bb312f5a.png)
+
+
+Ajuste de texto
+[121,102][1080,190]
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/title_album
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/name_artist_album
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/release_date_album
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/gnere_album
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/record_album
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/description
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/title_list_first
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/title_list_second
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+Ajuste de texto
+com.co.retrofit:id/navigation_collector
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Contraste de la imagen
+com.co.retrofit:id/fab
+La relación de contraste de la imagen es 1.70. Esta relación se basa en un color de primer plano estimado de #FAFAFA y un color de fondo estimado de #03DAC5. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Ajuste de texto
+com.co.retrofit:id/navigation_album
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+com.co.retrofit:id/navigation_artist_list
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+
+
+***
+# DESPUES DE LAS CORRECCIONES
+![screenshot_Vinyls_2022-11-27-14_21_54](https://user-images.githubusercontent.com/98785756/204155529-376fd934-bfaa-472f-a2fc-8a9af7e2c5c2.png)
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinyls. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Ajuste de texto
+com.co.retrofit:id/navigation_collector
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Contraste de la imagen
+com.co.retrofit:id/fab
+La relación de contraste de la imagen es 1.70. Esta relación se basa en un color de primer plano estimado de #FAFAFA y un color de fondo estimado de #03DAC5. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Ajuste de texto
+com.co.retrofit:id/navigation_album
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+com.co.retrofit:id/navigation_artist_list
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+
+
