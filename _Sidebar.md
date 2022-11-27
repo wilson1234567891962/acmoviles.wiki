@@ -37,4 +37,6 @@
 * [Estrategia de Pruebas Documento tecnico](https://uniandes-my.sharepoint.com/:w:/g/personal/w_gonzalezg_uniandes_edu_co/EbaSskjpXl1Jqc3qqs7MTsoBOxHpVLucEY0sQOmWQ-qL6A?e=rb7gg1)
 * [Micro-optimizaciones](Optimizaciones)
 * [Revisión estática de código](Revisión-estática-de-Accesibilidad)
+* [Correcciones de accesibilidad](Revision-Accesibilidad)
+
 	
