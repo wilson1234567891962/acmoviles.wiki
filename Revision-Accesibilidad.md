@@ -57,6 +57,10 @@ Ajuste de texto
 com.co.retrofit:id/navigation_artist_list
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
+***
+![screen5](https://user-images.githubusercontent.com/98785756/204155810-3322769b-8e4d-49ea-ac6e-3998a0f00663.png)
+
+
 
 
 ***
@@ -69,7 +73,9 @@ Ajuste de texto
 com.co.retrofit:id/navigation_collector
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-Contraste de la imagen
+C
+![screenshot_Vinyls_2022-11-27-14_25_48](https://user-images.githubusercontent.com/98785756/204155727-9158afd5-5b7b-4a18-ad0e-f059e5490fed.png)
+ontraste de la imagen
 com.co.retrofit:id/fab
 La relación de contraste de la imagen es 1.70. Esta relación se basa en un color de primer plano estimado de #FAFAFA y un color de fondo estimado de #03DAC5. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
 
