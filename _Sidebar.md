@@ -27,6 +27,7 @@
 * [Perfilamiento de la app](perfilamiento-app)
 * [Retroespectiva Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
 * [Reflexión estimación Sprint 2](https://miro.com/app/board/uXjVPAdc_a4=/)
+* [Burdom Chart Sprint 2](Burdom-Chart-Sprint-2)
 
 #### Sprint 3
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint3)
