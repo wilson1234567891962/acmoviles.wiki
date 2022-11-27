@@ -1,3 +1,5 @@
+Se instalo y se utilizó el Test de Accesibilidad de Google para hacer pruebas de accesibilidad dinámica, y se corrigieron los problemas más relevantes como se muestra en las siguientes imágenes
+
 # ANTES DE LAS CORRECCIONES
 
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinyls. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
