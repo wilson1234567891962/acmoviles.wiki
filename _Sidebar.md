@@ -33,6 +33,7 @@
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario-sprint3)
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
 * [Evidencia reunion del video semana 7  ](Evidencia7)
+* [Evidencia reunion del video semana 8  ](Evidencia8)
 * [Inventario de pruebas](Inventario-pruebas-sprint-3)
 * [Pruebas de reconocimiento](Firebase-sprint-3)
 * [Estrategia de Pruebas Documento tecnico](https://uniandes-my.sharepoint.com/:w:/g/personal/w_gonzalezg_uniandes_edu_co/EbaSskjpXl1Jqc3qqs7MTsoBOxHpVLucEY0sQOmWQ-qL6A?e=rb7gg1)
